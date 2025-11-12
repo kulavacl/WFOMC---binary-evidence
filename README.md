@@ -104,7 +104,16 @@ $ python wfomc/solver.py -i [input] -a [algo]
 ```
 
 ## References
-
+```
+@inproceedings{
+anonymous2025tractable,
+title={Tractable Weighted First-Order Model Counting with Bounded Treewidth Binary Evidence},
+author={K{\r u}la, V{\'a}clav and Kuang, Qipeng and Wang, Yuyi and Wang, Yuanhong and Ku{\v z}elka, Ond{\v r}ej },
+booktitle={The Fortieth AAAI Conference on Artificial Intelligence},
+year={2025},
+url={https://openreview.net/forum?id=rVgaJD0CfD}
+}
+```
 
 ```
 @inproceedings{DBLP:conf/uai/BremenK21,
